@@ -132,7 +132,7 @@ A perfect model would place all points along the diagonal line.
 
 The model demonstrates moderate predictive power and captures the overall trend despite substantial variability in the dataset.
 
-![Predicted vs Actual](images/predicted_vs_actual.png)
+![Predicted vs Actual](images/images/predicted_vs_actual.png)
 
 ---
 
@@ -171,3 +171,4 @@ Potential extensions include:
 ---
 
 ## Repository Structure
+
